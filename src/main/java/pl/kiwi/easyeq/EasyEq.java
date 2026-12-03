@@ -44,12 +44,12 @@ public class EasyEq implements ModInitializer {
                 public void clicked(int slotId, int button, ClickType clickType, Player clicker) {
                     if (slotId == 11) {
                         giveSet((ServerPlayer) clicker, false);
-                        clicker.closeContainer();
+                        clicker.closeHandledScreen();
                         return;
                     }
                     if (slotId == 15) {
                         giveSet((ServerPlayer) clicker, true);
-                        clicker.closeContainer();
+                        clicker.closeHandledScreen();
                         return;
                     }
                     super.clicked(slotId, button, clickType, clicker);
