@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "easyeq",
+  "version": "${version}",
+  "name": "easyEq",
+  "description": "Wybierz diamentowy lub netherytowy ekwipunek przez GUI.",
+  "authors": ["Kiwi"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["pl.kiwi.easyeq.EasyEq"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
